@@ -29,8 +29,9 @@ https://www.php.net/manual/zh/function.empty.php
 ## 3.PHP-5.3向更高版本迁移之不兼容
 
 原文链接：https://segmentfault.com/a/1190000000353091
-
+![](https://github.com/wangkaichimera/phpstudy/blob/master/img/screenshot-segmentfault.com-2019.10.28-10-56-47.png)
 
 ## 4.PHP5.0~5.6 各版本兼容性cURL文件上传功能实例分析
 
 原文链接：https://www.jb51.net/article/139950.htm
+![](https://github.com/wangkaichimera/phpstudy/blob/master/img/screenshot-www.jb51.net-2019.10.28-10-57-31.png)
